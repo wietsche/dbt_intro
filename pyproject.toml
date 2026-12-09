@@ -1,0 +1,12 @@
+[project]
+name = "dbt-intro"
+version = "0.1.0"
+description = "Minimal dbt demo: two models, dev/prod targets, one SQLite database per environment"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "dbt-core~=1.10.0",
+    "dbt-sqlite==1.10.0",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,21 @@
+# dbt finds this file automatically because it sits in the project root.
+# One SQLite database file per environment; paths are relative to the repo root.
+dbt_intro:
+  target: dev               # default when no --target is given
+  outputs:
+    dev:
+      type: sqlite
+      threads: 1
+      database: dev
+      schema: main
+      schemas_and_paths:
+        main: data/dev.db
+      schema_directory: data
+    prod:
+      type: sqlite
+      threads: 1
+      database: prod
+      schema: main
+      schemas_and_paths:
+        main: data/prod.db
+      schema_directory: data

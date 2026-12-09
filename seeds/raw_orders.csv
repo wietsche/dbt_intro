@@ -1,0 +1,11 @@
+order_id,customer,amount,status
+1,alice,120.00,completed
+2,bob,35.50,completed
+3,alice,60.00,cancelled
+4,carol,210.00,completed
+5,bob,15.25,completed
+6,dave,99.99,completed
+7,carol,40.00,completed
+8,alice,75.00,completed
+9,dave,20.00,cancelled
+10,bob,64.75,completed

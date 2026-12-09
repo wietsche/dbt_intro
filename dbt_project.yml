@@ -1,0 +1,10 @@
+name: dbt_intro
+version: "1.0.0"
+profile: dbt_intro          # matches the top-level key in profiles.yml
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  dbt_intro:
+    +materialized: table    # every model becomes a real table in SQLite
